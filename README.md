@@ -1,6 +1,6 @@
 Proyecto para la materia de algebra lineal 2025 PAO 2
 
-Miembros del proyecto:+
+Miembros del proyecto:
 
 Jordy Andrade  
 
